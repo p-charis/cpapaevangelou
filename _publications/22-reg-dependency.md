@@ -1,6 +1,7 @@
 ---
 title: "Regulating dependency: the political stakes of online platforms' deals with French publishers"
 collection: publications
+peer_reviewed: true
 permalink: /publication/9/8/22-reg-dependency
 abstract_available: true
 excerpt: >-

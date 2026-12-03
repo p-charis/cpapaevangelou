@@ -50,21 +50,17 @@ layout: default
 
       <section class="page__content" itemprop="text">
         {% if page.collection == 'publications' %}
-          <div class="publication-abstract">
-            <h2>ABSTRACT</h2>
-            {% if page.abstract_available and page.excerpt %}
-              {{ page.excerpt | markdownify }}
-            {% elsif page.abstract_available %}
-              {{ content }}
-            {% else %}
-              <p>Publisher abstract not included.</p>
-            {% endif %}
-          </div>
-          {% if page.paperurl %}
-            <p class="publication-action"><a class="button publication-source" href="{{ page.paperurl }}">{{ page.link_label | default: 'Read publication' }}</a></p>
-          {% endif %}
-          {% if page.pdfurl %}
-            <p class="publication-action"><a class="button publication-source" href="{{ page.pdfurl }}">{{ page.pdf_label | default: 'PDF' }}</a></p>
+          {% if page.peer_reviewed %}
+            <div class="publication-abstract">
+              <h2>ABSTRACT</h2>
+              {% if page.abstract_available and page.excerpt %}
+                {{ page.excerpt | markdownify }}
+              {% elsif page.abstract_available %}
+                {{ content }}
+              {% else %}
+                <p>Abstract not currently available.</p>
+              {% endif %}
+            </div>
           {% endif %}
           {% if page.citation %}
             <p class="recommended-citation"><strong>Recommended citation:</strong> {{ page.citation }}</p>

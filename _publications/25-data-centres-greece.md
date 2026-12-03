@@ -1,6 +1,7 @@
 ---
 title: "State, platform capitalism and infrastructural power: Microsoft's data centres in Greece 2.0"
 collection: publications
+peer_reviewed: true
 permalink: /publication/2025/microsoft-data-centres-greece
 date: 2025-02-25
 venue: "Platforms & Society"

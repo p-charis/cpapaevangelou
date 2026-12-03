@@ -1,6 +1,7 @@
 ---
 title: "Trading nuance for scale? Platform observability and content governance under the DSA"
 collection: publications
+peer_reviewed: true
 permalink: /publication/2025/platform-observability-dsa
 date: 2025-09-17
 abstract_available: true

@@ -1,6 +1,7 @@
 ---
 title: "Anti-vaccination and COVID-19 scepticism on Greek-speaking social media: A form of far-right propaganda"
 collection: publications
+peer_reviewed: true
 permalink: /publication/2025/antivaccination-far-right-propaganda
 date: 2024-10-28
 abstract_available: true

@@ -1,6 +1,7 @@
 ---
 title: "Institutionalising platform dependence: The paradox of the European Media Freedom Act"
 collection: publications
+peer_reviewed: true
 permalink: /publication/2026/emfa-platform-dependence
 date: 2026-09-17
 venue: "Internet Policy Review"

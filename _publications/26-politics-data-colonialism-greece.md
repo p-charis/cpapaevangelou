@@ -1,6 +1,7 @@
 ---
 title: "The Politics of Data Colonialism: Amazon and Microsoft’s Entanglement in Greece 2.0"
 collection: publications
+peer_reviewed: true
 permalink: /publication/2026/data-colonialism-greece
 date: 2026-01-01
 date_precision: year
