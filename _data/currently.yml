@@ -1,32 +1,51 @@
-# Edit current entries here. Move older entries into the history list when
-# you want to preserve them on the activity log page.
-updated: "June 2026"
+# Edit current entries here. When replacing an entry, move it to history,
+# mark it Read, and use an ISO date (YYYY-MM-DD). The log sorts newest first.
+updated: "December 2026"
 items:
   - label: "Reading"
     current:
+      - title: "Martyr!"
+        creator: "Kaveh Akbar"
+    history:
       - title: "The Mechanic and the Luddite"
         creator: "Jathan Sadowski"
+        status: "Read"
+        date: "2026-06-01"
       - title: "Hijab Butch Blues"
         creator: "Lamya H."
-    history: []
+        status: "Read"
+        date: "2026-06-01"
 
   - label: "Playing"
     current:
+      - title: "Grand Theft Auto VI"
+    history:
       - title: "Nothing at the moment :("
         note: "Very close to restarting Elden Ring."
-    history: []
+        status: "Read"
+        date: "2026-06-01"
 
   - label: "Watching"
     current:
+      - title: "Letterboxd"
+        url: "https://letterboxd.com/charis_p/"
+    history:
       - title: "TV: Game of Thrones"
+        status: "Read"
+        date: "2026-06-01"
       - title: "For films: check my Letterboxd page"
         url: "https://letterboxd.com/charis_p/"
-    history: []
+        status: "Read"
+        date: "2026-06-01"
 
   - label: "Listening"
     current:
+      - title: "As Killers Do"
+        creator: "Lael Neale"
+    history:
       - title: "From Takoma With Love"
         creator: "Oddisee"
         url: "https://open.qobuz.com/album/i6pbpkprqb01h"
         service: "Qobuz"
-    history: []
+        status: "Read"
+        date: "2026-06-01"

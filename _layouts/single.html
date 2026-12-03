@@ -57,6 +57,9 @@ layout: default
           {% if page.paperurl %}
             <p class="publication-action"><a class="button publication-source" href="{{ page.paperurl }}">{{ page.link_label | default: 'Read publication' }}</a></p>
           {% endif %}
+          {% if page.pdfurl %}
+            <p class="publication-action"><a class="button publication-source" href="{{ page.pdfurl }}">{{ page.pdf_label | default: 'PDF' }}</a></p>
+          {% endif %}
           {% if page.citation %}
             <p class="recommended-citation"><strong>Recommended citation:</strong> {{ page.citation }}</p>
           {% endif %}

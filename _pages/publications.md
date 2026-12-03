@@ -23,6 +23,7 @@ permalink: /publications/
 {% if post.authors %}<p class="publication-entry__authors">{{ post.authors }}</p>{% endif %}
 <div class="publication-entry__links">
 {% if post.paperurl %}<a href="{{ post.paperurl }}">{{ post.link_label | default: 'Publisher / source' }}</a>{% endif %}
+{% if post.pdfurl %}<a href="{{ post.pdfurl }}">{{ post.pdf_label | default: 'PDF' }}</a>{% endif %}
 <a href="{{ base_path }}{{ post.url }}">Details</a>
 </div>
 </article>

@@ -4,7 +4,7 @@ title: "Activity Log"
 permalink: /currently/
 ---
 
-<p class="archive-intro">A running record of what I am reading, playing, watching, and listening to.</p>
+<p class="archive-intro">What I'm currently enjoying and what I enjoyed in the past!</p>
 
 {% for item in site.data.currently.items %}
 <section class="activity-group activity-group--{{ forloop.index }}">
@@ -16,13 +16,13 @@ permalink: /currently/
       <h3>{% if entry.url %}<a href="{{ entry.url }}">{{ entry.title }}</a>{% else %}{{ entry.title }}{% endif %}</h3>
       {% if entry.creator %}<p>{{ entry.creator }}</p>{% endif %}
       {% if entry.note %}<p>{{ entry.note }}</p>{% endif %}
-      {% if entry.service %}<p><a class="text-link" href="{{ entry.url }}">Open on {{ entry.service }}</a></p>{% endif %}
     </div>
   </article>
   {% endfor %}
-  {% for entry in item.history %}
+  {% assign sorted_history = item.history | sort: 'date' | reverse %}
+  {% for entry in sorted_history %}
   <article class="archive-row activity-row">
-    <p class="archive-row__meta">{{ entry.date }}</p>
+    <p class="archive-row__meta">{{ entry.status | default: "Read" }}<br>{{ entry.date | date: "%B %Y" }}</p>
     <div>
       <h3>{% if entry.url %}<a href="{{ entry.url }}">{{ entry.title }}</a>{% else %}{{ entry.title }}{% endif %}</h3>
       {% if entry.creator %}<p>{{ entry.creator }}</p>{% endif %}

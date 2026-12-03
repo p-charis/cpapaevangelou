@@ -6,7 +6,7 @@ redirect_from:
   - /talks/
 ---
 
-<p class="archive-intro">Selected conference presentations, panels, seminars, and workshops.</p>
+<p class="archive-intro">Selected conference participation, presentations, panels, seminars, and workshops.</p>
 
 {% assign talks = site.talks | sort: 'date' | reverse %}
 {% assign current_year = '' %}
@@ -20,7 +20,7 @@ redirect_from:
   <p class="archive-row__meta">{{ post.date | date: '%-d %B' }}{% if post.location %}<br>{{ post.location }}{% endif %}</p>
   <div>
     <h3>{{ post.title }}</h3>
-    <p>{{ post.type }}{% if post.venue %} &middot; {{ post.venue }}{% endif %}</p>
+    <p>{{ post.type }}{% if post.venue %} | {{ post.venue }}{% endif %}</p>
     {% if post.content != empty %}<div class="archive-row__description">{{ post.content }}</div>{% endif %}
   </div>
 </article>

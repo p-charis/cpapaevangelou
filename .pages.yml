@@ -1,0 +1,290 @@
+# Pages CMS configuration for the public-facing content in this Jekyll site.
+# Template-heavy files are available in source mode to preserve Liquid/HTML.
+
+media:
+  input: images
+  output: /images
+
+content:
+  - name: publications
+    label: Publications
+    type: collection
+    path: _publications
+    subfolders: false
+    filename: "{year}-{primary}.md"
+    view:
+      fields: [title, date, venue]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: date
+        type: date
+        required: true
+      - name: date_precision
+        label: Date precision
+        type: string
+      - name: permalink
+        type: string
+      - name: status
+        type: string
+      - name: venue
+        type: string
+      - name: authors
+        type: text
+      - name: paperurl
+        label: Publication link
+        type: string
+      - name: link_label
+        label: Publication link text
+        type: string
+      - name: pdfurl
+        label: PDF link
+        type: string
+      - name: pdf_label
+        label: PDF link text
+        type: string
+      - name: citation
+        type: text
+      - name: abstract_available
+        type: boolean
+      - name: excerpt
+        type: text
+      - name: body
+        label: Summary or abstract
+        type: rich-text
+
+  - name: presentations
+    label: Presentations and events
+    type: collection
+    path: _talks
+    subfolders: false
+    filename: "{year}-{primary}.md"
+    view:
+      fields: [title, date, type, location]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: date
+        type: date
+        required: true
+      - name: type
+        label: Event type
+        type: string
+      - name: venue
+        type: string
+      - name: location
+        type: string
+      - name: permalink
+        type: string
+      - name: body
+        label: Description
+        type: rich-text
+
+  - name: teaching
+    label: Teaching
+    type: collection
+    path: _teaching
+    subfolders: false
+    filename: "{year}-{primary}.md"
+    view:
+      fields: [title, date, type, venue]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: date
+        type: date
+      - name: type
+        type: string
+      - name: venue
+        label: Institution or venue
+        type: string
+      - name: location
+        type: string
+      - name: permalink
+        type: string
+      - name: body
+        label: Description
+        type: rich-text
+
+  - name: press
+    label: Press and media
+    type: collection
+    path: _press
+    subfolders: false
+    filename: "{year}-{primary}.md"
+    view:
+      fields: [title, date, type, venue]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: date
+        type: date
+      - name: type
+        type: string
+      - name: venue
+        type: string
+      - name: location
+        type: string
+      - name: permalink
+        type: string
+      - name: link
+        label: Article or recording URL
+        type: string
+      - name: excerpt
+        type: text
+      - name: body
+        label: Description
+        type: rich-text
+
+  - name: portfolio
+    label: Projects and resources
+    type: collection
+    path: _portfolio
+    subfolders: false
+    filename: "{primary}.md"
+    view:
+      fields: [title, link]
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: link
+        type: string
+      - name: description
+        type: text
+      - name: body
+        type: rich-text
+
+  - name: currently
+    label: Currently enjoying and activity history
+    type: file
+    path: _data/currently.yml
+    fields:
+      - name: updated
+        type: string
+      - name: items
+        type: object
+        list: true
+        fields:
+          - name: label
+            type: string
+          - name: current
+            type: object
+            label: Current entries
+            list: true
+            fields:
+              - name: title
+                type: string
+                required: true
+              - name: creator
+                type: string
+              - name: note
+                type: text
+              - name: url
+                type: string
+              - name: service
+                type: string
+          - name: history
+            type: object
+            label: Activity log history
+            list: true
+            fields:
+              - name: title
+                type: string
+                required: true
+              - name: creator
+                type: string
+              - name: note
+                type: text
+              - name: url
+                type: string
+              - name: service
+                type: string
+              - name: status
+                type: string
+                label: Past status
+                default: Read
+              - name: date
+                type: date
+          - name: profile_url
+            type: string
+          - name: profile_label
+            type: string
+
+  - name: navigation
+    label: Site navigation
+    type: file
+    path: _data/navigation.yml
+    fields:
+      - name: main
+        type: object
+        list: true
+        fields:
+          - name: title
+            type: string
+            required: true
+          - name: url
+            type: string
+            required: true
+
+  - name: homepage
+    label: Homepage (source)
+    type: file
+    path: _pages/about.md
+    format: code
+
+  - name: cv
+    label: CV page (source)
+    type: file
+    path: _pages/cv.md
+    format: code
+
+  - name: other-pages
+    label: Other site pages (source)
+    type: collection
+    path: _pages
+    subfolders: false
+    format: code
+    exclude: [about.md, cv.md]
+    operations: false
+
+  - name: site-settings
+    label: "Advanced: site settings"
+    type: file
+    path: _config.yml
+    format: code
+
+  - name: profile-data
+    label: "Advanced: profile and interface text"
+    type: group
+    items:
+      - name: authors
+        label: Authors data (source)
+        type: file
+        path: _data/authors.yml
+        format: code
+      - name: interface-text
+        label: Interface labels (source)
+        type: file
+        path: _data/ui-text.yml
+        format: code
+
+settings:
+  content:
+    merge: true
