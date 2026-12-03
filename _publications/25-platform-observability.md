@@ -3,6 +3,7 @@ title: "Trading nuance for scale? Platform observability and content governance 
 collection: publications
 permalink: /publication/2025/platform-observability-dsa
 date: 2025-09-17
+abstract_available: true
 venue: "Internet Policy Review"
 authors: "Charis Papaevangelou and Fabio Votta"
 paperurl: "https://doi.org/10.14763/2025.3.2037"

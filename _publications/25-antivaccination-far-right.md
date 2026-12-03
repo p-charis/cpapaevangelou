@@ -3,6 +3,7 @@ title: "Anti-vaccination and COVID-19 scepticism on Greek-speaking social media:
 collection: publications
 permalink: /publication/2025/antivaccination-far-right-propaganda
 date: 2024-10-28
+abstract_available: true
 venue: "Class, Culture, and the Media in Greece"
 authors: "Nikos Smyrnaios, Charis Papaevangelou, and Panagiotis Tsimpoukis"
 paperurl: "https://doi.org/10.1007/978-3-031-55127-7_9"

@@ -50,11 +50,16 @@ content:
       - name: citation
         type: text
       - name: abstract_available
+        label: Publisher abstract available
+        description: Set true only when the text below is copied verbatim from the publication.
         type: boolean
       - name: excerpt
+        label: Abstract text (verbatim from the publication)
+        description: Leave blank if you do not have the published abstract text.
         type: text
       - name: body
-        label: Summary or abstract
+        label: Full abstract (verbatim from the publication)
+        description: Use only the publisher's abstract verbatim. Do not write a summary.
         type: rich-text
 
   - name: presentations

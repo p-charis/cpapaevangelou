@@ -17,7 +17,7 @@ layout: default
 <main id="main">
   <article class="page{% if page.collection == 'publications' %} publication-page{% endif %}" itemscope itemtype="http://schema.org/CreativeWork">
     {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-    {% if page.excerpt %}<meta itemprop="description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
+    {% if page.abstract_available and page.excerpt %}<meta itemprop="description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.date %}<meta itemprop="datePublished" content="{{ page.date | date: "%B %d, %Y" }}">{% endif %}
     {% if page.modified %}<meta itemprop="dateModified" content="{{ page.modified | date: "%B %d, %Y" }}">{% endif %}
 
@@ -51,8 +51,14 @@ layout: default
       <section class="page__content" itemprop="text">
         {% if page.collection == 'publications' %}
           <div class="publication-abstract">
-            <h2>{% if page.abstract_available %}Abstract{% else %}Summary{% endif %}</h2>
-            {% if page.abstract_available %}{{ page.excerpt | markdownify }}{% else %}{{ content }}{% endif %}
+            <h2>ABSTRACT</h2>
+            {% if page.abstract_available and page.excerpt %}
+              {{ page.excerpt | markdownify }}
+            {% elsif page.abstract_available %}
+              {{ content }}
+            {% else %}
+              <p>Publisher abstract not included.</p>
+            {% endif %}
           </div>
           {% if page.paperurl %}
             <p class="publication-action"><a class="button publication-source" href="{{ page.paperurl }}">{{ page.link_label | default: 'Read publication' }}</a></p>
