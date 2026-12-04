@@ -42,11 +42,7 @@ redirect_from:
         <div>
           <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
           {% if post.authors %}<p class="publication-row__authors">{{ post.authors }}</p>{% endif %}
-          <div class="publication-row__links">
-            {% if post.paperurl %}<a href="{{ post.paperurl }}">Publication</a>{% endif %}
-            {% if post.pdfurl %}<a href="{{ post.pdfurl }}">Author accepted manuscript (PDF)</a>{% endif %}
-            <a href="{{ post.url | relative_url }}">Details</a>
-          </div>
+          {% if post.pdfurl %}<p class="publication-row__links"><a href="{{ post.pdfurl }}">{{ post.pdf_label | default: 'Author accepted manuscript (PDF)' }}</a></p>{% endif %}
         </div>
       </article>
     {% endfor %}
